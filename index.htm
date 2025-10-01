@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MACCA</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="logocolegio.png" alt="" width="15%"></a>
+    <a class="navbar-brand" href="#">MACCA</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+            
+          <a class="nav-link active" aria-current="page" href="#">Guido</a>
+        </li>
+     
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Assuntos
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Introdução</a></li>
+            <li><a class="dropdown-item" href="#assunto1">Biografia </a></li>
+            <li><a class="dropdown-item" href="#assunto2">Processos</a></li>
+            <li><a class="dropdown-item" href="#">Como funciona</a></li>
+            <li><a class="dropdown-item" href="#">Objetivos</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">GRUPO</a></li>
+          </ul>
+        </li>
+        
+      </ul>
+    
+    </div>
+  </div>
+</nav>
+
+<section class="partebanner">
+    <img class="banner" src="Banner (Laranja).jpg" alt="" >
+</section>
+
+<h1>destaques dos temas</h1>
+<section class="destaques">
+    
+
+    <div class="card" style="width: 18rem;">
+  <img src="guidao3.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Nesse trabalho vamos falar sobre a biografia do Guido Van Rossum</p>
+ <a class="btn btn-primary" href="#assunto1" role="button">Link</a>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="guidao2.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Contextualizando, o Guido é o criador do Python que influenciou no processo de criação da maioria dos sites de hoje em dia.</p>
+  <a class="btn btn-primary" href="assunto2" role="button">Link</a>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="guidao 1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">A seguir vamos falar aprofundamente sobre a vida do Guido Van Rossum.</p>
+  <a class="btn btn-primary" href="#" role="button">Link</a>
+  </div>
+</div>
+</section>
+
+<h1>Vídeo: História da Linguagem de Programação Mais Popular do Mundo</h1>
+<section class="video">
+  <iframe width="100%" height="100%" src="https://www.youtube.com/embed/GfH4QL4VqJ0?si=zcNU2yz2G0Pynis7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+<h1>CONTEUDO</h1>
+<section class="conteudo">
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Biografia
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Guido van Rossum (1956, Holanda) é o criador da linguagem Python, lançada em 1991. Formou-se em Matemática e Computação na Universidade de Amsterdã e trabalhou no CWI, onde ganhou experiência que o levou a desenvolver o Python. Passou por empresas como Google (criou o App Engine em Python) e Dropbox, e em 2020 juntou-se à Microsoft. Liderou o Python por quase 30 anos como BDFL (líder vitalício benevolente), até deixar o cargo em 2018. Sua principal marca é defender uma programação simples, legível e acessível, o que tornou o Python uma das linguagens mais populares do mundo.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+       Como Funciona
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Python é uma linguagem de programação de alto nível, fácil de ler e escrever.
+
+Interpretação linha por linha: o código não precisa ser “compilado” antes, o interpretador lê e executa direto.
+
+Sintaxe simples: usa indentação (espaços/tabs) pra organizar blocos de código, tipo funções, laços, condições etc.
+
+Bibliotecas prontas: já vem com várias ferramentas (math, random, datetime…) e ainda dá pra instalar outras (tipo NumPy, Pandas, Flask).
+
+Multiparadigma: você pode programar de forma procedural, orientada a objetos ou até funcional.
+
+Portável: roda em Windows, Linux, Mac, até em celular.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Processo de Criação
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>A linguagem de programação Python foi criada no final da década de 1980 por Guido van
+Rossum, um programador holandês.
+Na época, ele trabalhava no Centrum Wiskunde & Informatica (CWI), um centro de pesquisa
+na Holanda, e estava envolvido com o desenvolvimento da linguagem ABC, voltada para
+iniciantes em programação. Embora a linguagem ABC tivesse uma sintaxe simples e fosse
+fácil de aprender, ela apresentava várias limitações, especialmente no que diz respeito à
+sua extensibilidade.
+Insatisfeito com essas limitações, Guido decidiu criar uma nova linguagem que mantivesse
+a simplicidade e clareza da ABC, mas que fosse mais poderosa, flexível e prática para
+programadores profissionais. Durante o final de 1989, ele começou a desenvolver essa
+nova linguagem como um projeto pessoal.
+Ele buscava criar uma linguagem que fosse fácil de ler e escrever, com uma sintaxe limpa e
+elegante, além de ser adequada para automação de tarefas e desenvolvimento de sistemas
+mais complexos.
+O nome “Python” não veio do animal, mas sim do grupo de comédia britânico “Monty
+Python's Flying Circus”, do qual Guido era fã. O objetivo era dar à linguagem um nome
+curto, único e um pouco irreverente.
+O primeiro lançamento público do Python aconteceu em 1991, com a versão 0.9.0. Essa
+versão já incluía muitos dos recursos que ainda hoje caracterizam a linguagem, como
+estruturas de dados poderosas (listas, dicionários), controle de fluxo, funções e tratamento
+de exceções.
+Com o tempo, Python foi ganhando popularidade, graças à sua clareza, facilidade de
+aprendizado e à grande comunidade de desenvolvedores.
+
+      </div>
+    </div>
+  </div>
+<div class="accordion-item">
+    <h2 class="accordion-header">
+      <button src="#assunto1" class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Objetivos
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Os objetivos da linguagem de programação Python envolvem tornar a programação mais
+simples, acessível e eficiente.
+Foi criada com a intenção de ser clara, legível e poderosa. Python busca facilitar a leitura e
+escrita de código, promovendo uma sintaxe limpa e próxima da linguagem humana, o que
+ajuda tanto iniciantes quanto programadores experientes.
+Um de seus principais objetivos é favorecer soluções simples em vez de complexas,
+seguindo o princípio de que "o simples é melhor que o complexo".
+Além disso, Python é uma linguagem portável, funcionando em diferentes sistemas
+operacionais com poucas alterações no código. É também altamente produtiva, permitindo
+desenvolver rapidamente aplicativos, scripts e protótipos com menos linhas de código.
+Seu uso é vasto, abrangendo áreas como desenvolvimento web, ciência de dados,
+automação, inteligência artificial, jogos, entre outras.
+Python é interpretada e dinamicamente tipada, o que significa que não precisa ser
+compilada antes da execução e não exige a declaração de tipos de variáveis.
+Outro objetivo importante é manter uma comunidade ativa e colaborativa, que contribui com
+milhares de bibliotecas e ferramentas que ampliam suas funcionalidades.
+Esses objetivos tornam Python uma das linguagens mais populares e versáteis da
+atualidade.
+    </div>
+  </div>
+</div>
+</section>
+
+<h1>GALERIA DE FOTOS</h1>
+<section class="galeria">
+  <div>
+    <img class="imggaleria" src="Negrole.PNG" alt="">
+  </div>
+    <div>
+    <img class="imggaleria" src="Lorenzo.PNG" alt="">
+  </div>
+    <div>
+    <img class="imggaleria" src="Bolinho Ana Maria.PNG" alt="">
+  </div> 
+   <div>
+    <img class="imggaleria" src="cocofanto elefanto.PNG" alt="">
+  </div>  
+</section>
+
+
+    
+</body>
+</html>
